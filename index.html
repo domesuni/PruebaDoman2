@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+ <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+
+  <title>Estructura HTML5 con secciones</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #0ccc12;
+      color: #fff;
+      padding: 60px;
+    }
+
+    header h1 {
+      margin-bottom: 10px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 15px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 40px;
+      min-height: 200px;
+    }
+
+    #inicio {
+      background: #11fff1;
+    }
+
+    #servicios {
+      background: #ccc;
+    }
+
+    #contacto {
+      background: #ccc132;
+    }
+
+    footer {
+      background: #002940;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+  
+  <header>
+    <h1>Mi Página Web</h1>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<img src="froggo.jpg" class="card-img-top" alt="froggo.jpg">
+
+  <section id="inicio">
+    <h2>Inicio</h2>
+    <p>Bienvenido a mi página web. Aquí vendémoste tractores.</p>
+
+	<div class="d-grid gap-2">
+  		<button class="btn btn-primary" type="button">Quiero Tractor</button>
+  		<button class="btn btn-primary" type="button">Vendo Gambas</button>
+	</div>
+
+<div id="carouselExample" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://www.thesprucepets.com/thmb/8UgAnzf_7o7i7qPPr528XtM0IW8=/2121x0/filters:no_upscale():strip_icc()/GettyImages-839279536-313d30c290584bc0a207bc6243263bd4.jpg" class="d-block w-100" alt="Dog1">
+    </div>
+    <div class="carousel-item">
+      <img src="https://media.istockphoto.com/id/1864454893/photo/black-and-tan-dachshund-close-up-looking-directly-at-the-camera-in-a-field.jpg?s=612x612&w=0&k=20&c=fTZ0oBI2XHMJC7vOi8r2cUT0bvSLhcpd4BiwWfL6Ye0=" class="d-block w-100" alt="Dog2">
+    </div>
+    <div class="carousel-item">
+      <img src="https://spotpetinsurance.ca/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fm5ehn3s5t7ec%2Fwp-image-199674%2Fbab418950675efd15ffeb714facd196b%2FDachshund.jpeg&w=3840&q=75" class="d-block w-100" alt="dog3">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#Dog2" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#Dog3" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+  </section>
+
+
+
+  <section id="servicios">
+    <h2>Servicios</h2>
+    <p>Ofrecemos distintos servicios adaptados a tus necesidades.</p>
+
+<div class="card" style="width: 18rem;">
+  <img src="https://occ-0-8407-114.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbNIwi1nfeRDgsZQ2sabFG7J4Ii6B3lQK-l2_W13shP4E5knbssdCetbvCAysyefwuY4QP1omrW1VUF6wVf1OCon6-k7zNuZ8Zaq.jpg?r=9c5">
+  <div class="card-body">
+    <h5 class="card-title">Cuando no haces los deberes</h2>
+    <p class="card-text">Hola Profe :))</p>
+    <a href="#" class="btn btn-primary">Compro Sapo</a>
+  </div>
+	</div>
+
+  </section>
+
+
+
+<section id="contacto">
+    <h2>Contacto</h2>
+    <p>Puedes ponerte en contacto con nosotros a través del formulario.</p>
+  
+<div class="card" style="width: 18rem;">
+  <img src="https://static.vecteezy.com/system/resources/previews/054/112/944/non_2x/cute-cartoon-green-frog-illustration-vector.jpg" class="card-img-top" alt="cute-cartoon-green-frog-illustration-vector" class="card-img-top" alt="ImagenSpace">
+  <div class="card-body">
+    <p class="card-text">BIG FROG.</p>
+  </div>
+</div>
+
+</section>
+
+
+
+
+
+
+  <footer>
+    <p>&copy; 2025 Mi Página Web</p>
+  </footer>
+
+</body>
+</html>
